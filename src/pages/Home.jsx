@@ -4,6 +4,7 @@ import imgTurboDocs from '../assets/turbo.png';
 import imgFixaBairro from '../assets/fixabairro.png';
 import imgFacilita from '../assets/Facilita.png';
 import imgTurboChat from '../assets/Captura de ecrã de 2025-03-28 22-36-15.png';
+import imgQuemSomos from '../assets/Quemsomos.jpg';
 export default function Home() {
   const statDevsRef = useRef(null);
   
@@ -111,7 +112,7 @@ export default function Home() {
         <div className="max-w-container-max mx-auto px-5 md:px-margin-desktop grid md:grid-cols-12 gap-gutter items-center">
           <div className="md:col-span-6 relative group">
             <div className="absolute -inset-4 bg-electric-violet/10 blur-xl opacity-0 group-hover:opacity-100 transition-opacity duration-700"></div>
-            <img className="w-full transition-all duration-700 rounded-lg relative z-10" alt="Team collaborating" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAeIASQY8JTkurEWYaE5HUL7L_S_0Ffcc-AGSqWwvt9XZM-2T8rtkWnu15c5Fgo5gBUNmb7B5FaixE0JBvSV2RhPbByBicRDY9pb2nlbD5owodTsboc0iSbT8aMSvIPP1falcjTycl0_u7d1cLVpN8OkgRicSBcg5-xTF5Xhg3eVvPaVBab8pBaN-2qnYh0DRibMohS_jI17bDNWodvm1kSmiIkaYgAE7-xoYfM4qiiwXi0gg1mtH8CDG5l0C0h2OxkOxT9nifl7pq5"/>
+            <img className="w-full transition-all duration-700 rounded-lg relative z-10" alt="Equipa colaborando" src={imgQuemSomos}/>
           </div>
           <div className="md:col-span-6">
             <span className="font-label-caps text-label-caps text-electric-violet mb-stack-md block">Nossa Identidade</span>
@@ -199,41 +200,41 @@ export default function Home() {
           </div>
           <div className="grid md:grid-cols-12 gap-gutter">
             {/* TurboDocs — Featured (large) */}
-            <div className="col-span-12 md:col-span-8 group relative overflow-hidden rounded-xl h-[260px] sm:h-[360px] md:h-[500px] border border-glass-border">
+            <Link to="/portfolio/turbodocs-gen" className="col-span-12 md:col-span-8 group relative overflow-hidden rounded-xl h-[260px] sm:h-[360px] md:h-[500px] border border-glass-border block">
               <img className="absolute inset-0 w-full h-full object-cover transition-all duration-700 group-hover:scale-105" alt="TurboDocs" src={imgTurboDocs}/>
               <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent p-10 flex flex-col justify-end">
                 <span className="font-label-caps text-xs text-electric-violet mb-2 uppercase">Document Automation / SaaS</span>
                 <h3 className="font-display-lg text-headline-xl text-white mb-2">TURBODOCS</h3>
                 <p className="font-body-md text-white/80 max-w-md opacity-0 group-hover:opacity-100 transition-opacity duration-500">Gera mais de 10.000 documentos por sessão — certificados, contratos e declarações — a partir de um único modelo.</p>
               </div>
-            </div>
+            </Link>
             {/* FixaBairro */}
-            <div className="col-span-12 md:col-span-4 group relative overflow-hidden rounded-xl h-[220px] sm:h-[300px] md:h-[500px] border border-glass-border">
+            <Link to="/portfolio/fixabairro" className="col-span-12 md:col-span-4 group relative overflow-hidden rounded-xl h-[220px] sm:h-[300px] md:h-[500px] border border-glass-border block">
               <img className="absolute inset-0 w-full h-full object-cover transition-all duration-700 group-hover:scale-105" alt="FixaBairro" src={imgFixaBairro}/>
               <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent p-10 flex flex-col justify-end">
                 <span className="font-label-caps text-xs text-electric-violet mb-2 uppercase">Civic Tech / Geo-mapping</span>
                 <h3 className="font-display-lg text-headline-lg text-white mb-2">FIXABAIRRO</h3>
                 <p className="font-body-md text-white/80 opacity-0 group-hover:opacity-100 transition-opacity duration-500">Mapa interativo de problemas comunitários reportados pelos cidadãos.</p>
               </div>
-            </div>
+            </Link>
             {/* Facilita */}
-            <div className="col-span-12 md:col-span-5 group relative overflow-hidden rounded-xl h-[220px] sm:h-[280px] md:h-[400px] border border-glass-border">
+            <Link to="/portfolio/facilita" className="col-span-12 md:col-span-5 group relative overflow-hidden rounded-xl h-[220px] sm:h-[280px] md:h-[400px] border border-glass-border block">
               <img className="absolute inset-0 w-full h-full object-cover transition-all duration-700 group-hover:scale-105" alt="Facilita" src={imgFacilita}/>
               <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent p-10 flex flex-col justify-end">
                 <span className="font-label-caps text-xs text-electric-violet mb-2 uppercase">GovTech / Mobile App</span>
                 <h3 className="font-display-lg text-headline-lg text-white mb-2">FACILITA</h3>
                 <p className="font-body-md text-white/80 opacity-0 group-hover:opacity-100 transition-opacity duration-500">Tire a sua senha em instituições públicas pelo telemóvel. Sem filas.</p>
               </div>
-            </div>
+            </Link>
             {/* TurboChat */}
-            <div className="col-span-12 md:col-span-7 group relative overflow-hidden rounded-xl h-[220px] sm:h-[280px] md:h-[400px] border border-glass-border">
+            <Link to="/portfolio/turbochat" className="col-span-12 md:col-span-7 group relative overflow-hidden rounded-xl h-[220px] sm:h-[280px] md:h-[400px] border border-glass-border block">
               <img className="absolute inset-0 w-full h-full object-cover transition-all duration-700 group-hover:scale-105" alt="TurboChat" src={imgTurboChat}/>
               <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent p-10 flex flex-col justify-end">
                 <span className="font-label-caps text-xs text-electric-violet mb-2 uppercase">AI Agents / Meta API</span>
                 <h3 className="font-display-lg text-headline-lg text-white mb-2">TURBOCHAT</h3>
                 <p className="font-body-md text-white/80 opacity-0 group-hover:opacity-100 transition-opacity duration-500">Chatbots e agentes de IA com API do Meta para automatizar vendas no digital.</p>
               </div>
-            </div>
+            </Link>
           </div>
         </div>
       </section>

@@ -1,26 +1,29 @@
-import { useEffect } from 'react';
 import { Link } from 'react-router-dom';
+import imgEmanuel from '../assets/Emanuel.jpeg';
+import imgFatima from '../assets/Fatima.png';
+import imgVitor from '../assets/Vitor.JPG';
+import imgJoana from '../assets/Joana.JPG';
 
 const teamMembers = [
   {
     name: "Emanuel Joao",
     role: "CEO e Desenvolvedor",
     description: "Visionário por trás da TurboDocs, programando ativamente e conduzindo a estratégia global do nosso grupo.",
-    image: "https://lh3.googleusercontent.com/aida-public/AB6AXuDZ00WI1lJyaPygBUl18rP1eKY46a1JMVo9gLjXkaHnsL062Fo3kh3YSIuQC7hG9pKcfU8A0CI1swGuR-VHPD5FrAXNIAVs0RLy6k2fe_raJg_BTlYhqtZq4xI3fNVX9N5dlGeDliqus3nHZVzGYankivTulK6_mGWc8v7T6sw6IuDuGkMcXlHWjA8n3XmxxsoIo5zvru7ieEKxySCmXuw_KTsvKa2vWWzFTXohPMiqIg8Km1vRmcZfSSnwvVOfXEVRLaySTpRCFN0U",
+    image: imgEmanuel,
     icons: ["military_tech", "language"]
   },
   {
     name: "Fatima Joao",
     role: "Secretária e Analista de Sistemas",
     description: "O coração do grupo, mantendo tudo organizado enquanto analisa e otimiza os nossos sistemas diários.",
-    image: "https://lh3.googleusercontent.com/aida-public/AB6AXuCHTIWxPIF1f0yTq4NNIdyxFWU_2-_pBYZ7ZjA6rZIkVzLOb04uiODX4LS--XbXNsA4SSYb9n1GegNSBgYpIEEoDMfl1KgMFGOXEil2x9iCF2a2l1FA6JSbDTNnG2M4Z0Rt2_7YtUa9ZIP1SjhWhGdUYh9_TvXW0lCw8j2rUR-2IR8NLTSvfTUsZ7G50zvsNeJpel9xu8zWysKuL54f9uk0SAolCWWgwKP7UOHV6cLM2lhJuUA-bo0gkEzCl4T3C1SPVi8AShm6QMNc",
+    image: imgFatima,
     icons: ["manage_accounts", "calendar_month"]
   },
   {
     name: "Vitor Antonio",
     role: "Apresentador de Projetos",
     description: "O rosto do grupo. Vitor é responsável por apresentar as nossas soluções tecnológicas ao público e parceiros de forma clara e cativante.",
-    image: "https://lh3.googleusercontent.com/aida-public/AB6AXuCjUuYa54UIRT9a6_Ys-PFKg7Z0ouH1cCNkN_9odzYtMnysYfceqs09LbYqXgBy-cu7ygKwvBsbjOCauNO-K5IF1-IZhC9tBelaem4iwxJrHF523iqS60Aao9fk1h4W08b3Jdl9Gjp88r3Nd8fL7f2z24PqV6b-jgHv22tcsSddRoiFkWHHt8cnz4xHykq20HfYhHOOei1tRrNr-oTQHfO1KCwfsfvtw9jskMoe7N8XqrfMqDaQOdOHznmCnSup3wVOlfHZlcoAaBhX",
+    image: imgVitor,
     icons: ["terminal", "cloud"]
   },
   {
@@ -41,11 +44,11 @@ const teamMembers = [
     name: "Joana Cahanda",
     role: "Marketing",
     description: "A voz do nosso grupo para o mundo. Joana cria estratégias de comunicação e ajuda as nossas ideias a chegarem mais longe.",
-    image: "https://lh3.googleusercontent.com/aida-public/AB6AXuCHTIWxPIF1f0yTq4NNIdyxFWU_2-_pBYZ7ZjA6rZIkVzLOb04uiODX4LS--XbXNsA4SSYb9n1GegNSBgYpIEEoDMfl1KgMFGOXEil2x9iCF2a2l1FA6JSbDTNnG2M4Z0Rt2_7YtUa9ZIP1SjhWhGdUYh9_TvXW0lCw8j2rUR-2IR8NLTSvfTUsZ7G50zvsNeJpel9xu8zWysKuL54f9uk0SAolCWWgwKP7UOHV6cLM2lhJuUA-bo0gkEzCl4T3C1SPVi8AShm6QMNc",
+    image: imgJoana,
     icons: ["palette", "token"]
   }
 ];
-
+import { useEffect } from 'react';
 export default function Team() {
   useEffect(() => {
     const observerOptions = {
