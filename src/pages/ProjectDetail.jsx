@@ -28,7 +28,7 @@ export default function ProjectDetail() {
               <span className="material-symbols-outlined text-base">arrow_back</span>
               Voltar ao Portfólio
             </Link>
-            <span className="font-label-caps text-[11px] text-electric-violet uppercase mb-2">{project.category}</span>
+            <span className="font-label-caps text-[11px] text-azur uppercase mb-2">{project.category}</span>
             <h1 className="font-display-xl text-[48px] sm:text-[64px] md:text-[80px] text-white leading-none mb-3">{project.name}</h1>
             <p className="font-label-caps text-base text-white/80 italic">{project.tagline}</p>
           </div>
@@ -52,9 +52,9 @@ export default function ProjectDetail() {
               <h2 className="font-headline-lg text-headline-lg text-on-surface uppercase border-b border-glass-border pb-4 mb-6">Funcionalidades</h2>
               <div className="flex flex-wrap gap-3">
                 {project.tags.map(tag => (
-                  <div key={tag} className="flex items-center gap-2 bg-electric-violet/10 border border-electric-violet/20 px-4 py-2 rounded-full">
-                    <span className="w-2 h-2 bg-electric-violet rounded-full"></span>
-                    <span className="font-label-caps text-xs text-electric-violet">{tag}</span>
+                  <div key={tag} className="flex items-center gap-2 bg-azur/10 border border-azur/20 px-4 py-2 rounded-full">
+                    <span className="w-2 h-2 bg-azur rounded-full"></span>
+                    <span className="font-label-caps text-xs text-azur">{tag}</span>
                   </div>
                 ))}
               </div>
@@ -69,8 +69,8 @@ export default function ProjectDetail() {
               <div className="space-y-3">
                 {project.stack.map(tech => (
                   <div key={tech} className="flex items-center gap-3">
-                    <div className="w-8 h-8 bg-electric-violet/10 rounded flex items-center justify-center flex-shrink-0">
-                      <span className="material-symbols-outlined text-electric-violet text-sm" style={{fontVariationSettings:"'FILL' 1"}}>code</span>
+                    <div className="w-8 h-8 bg-azur/10 rounded flex items-center justify-center flex-shrink-0">
+                      <span className="material-symbols-outlined text-azur text-sm" style={{fontVariationSettings:"'FILL' 1"}}>code</span>
                     </div>
                     <span className="font-label-caps text-sm text-on-surface">{tech}</span>
                   </div>
@@ -79,11 +79,11 @@ export default function ProjectDetail() {
             </div>
 
             {/* CTA */}
-            <div className="glass-card p-8 bg-electric-violet/5 border-electric-violet/30">
+            <div className="glass-card p-8 bg-azur/5 border-azur/30">
               <h3 className="font-headline-lg text-headline-md text-on-surface uppercase mb-3">Interessado?</h3>
               <p className="font-body-md text-body-md text-on-surface-variant mb-6">Fale connosco para saber mais sobre este projeto ou como podemos trabalhar juntos.</p>
               <Link to="/contact">
-                <button className="w-full bg-electric-violet text-white py-3 font-label-caps text-label-caps uppercase tracking-widest transition-transform hover:scale-105 active:scale-95">
+                <button className="w-full bg-azur text-white py-3 font-label-caps text-label-caps uppercase tracking-widest transition-transform hover:scale-105 active:scale-95">
                   Entrar em Contacto
                 </button>
               </Link>
@@ -96,10 +96,10 @@ export default function ProjectDetail() {
           <section className="mt-section-gap border-t border-glass-border pt-section-gap">
             <div className="flex items-end justify-between mb-12">
               <div>
-                <span className="font-label-caps text-label-caps text-electric-violet mb-2 block uppercase">Explorar</span>
+                <span className="font-label-caps text-label-caps text-azur mb-2 block uppercase">Explorar</span>
                 <h2 className="font-headline-xl text-headline-xl text-on-surface uppercase">Outros Projetos</h2>
               </div>
-              <Link className="font-label-caps text-label-caps text-electric-violet border-b border-electric-violet pb-1 hover:text-on-surface transition-colors" to="/portfolio">
+              <Link className="font-label-caps text-label-caps text-azur border-b border-azur pb-1 hover:text-on-surface transition-colors" to="/portfolio">
                 Ver todos
               </Link>
             </div>
@@ -114,14 +114,14 @@ export default function ProjectDetail() {
                         className="absolute inset-0 w-full h-full object-cover group-hover:scale-105 transition-all duration-700"
                       />
                       <div className="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent flex items-end p-4">
-                        <div className="w-8 h-8 bg-electric-violet flex items-center justify-center rounded">
+                        <div className="w-8 h-8 bg-azur flex items-center justify-center rounded">
                           <span className="material-symbols-outlined text-white text-sm" style={{fontVariationSettings:"'FILL' 1"}}>{p.icon}</span>
                         </div>
                       </div>
                     </div>
                     <div className="p-6 flex-grow">
-                      <span className="font-label-caps text-[10px] text-electric-violet uppercase">{p.category}</span>
-                      <h3 className="font-headline-lg text-headline-md text-on-surface mt-1 group-hover:text-electric-violet transition-colors">{p.name}</h3>
+                      <span className="font-label-caps text-[10px] text-azur uppercase">{p.category}</span>
+                      <h3 className="font-headline-lg text-headline-md text-on-surface mt-1 group-hover:text-azur transition-colors">{p.name}</h3>
                       <p className="font-body-md text-sm text-on-surface-variant mt-2 italic">{p.tagline}</p>
                     </div>
                   </article>

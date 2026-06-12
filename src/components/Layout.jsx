@@ -7,8 +7,8 @@ export default function Layout({ children }) {
 
   const getNavClass = (path) => {
     return location.pathname === path
-      ? "text-electric-violet font-bold border-b-2 border-electric-violet pb-1 font-body-md text-body-md"
-      : "text-on-surface-variant font-body-md text-body-md hover:text-electric-violet transition-colors duration-300";
+      ? "text-azur font-bold border-b-2 border-azur pb-1 font-body-md text-body-md"
+      : "text-on-surface-variant font-body-md text-body-md hover:text-azur transition-colors duration-300";
   };
 
   const closeMobile = () => setMenuOpen(false);
@@ -31,7 +31,7 @@ export default function Layout({ children }) {
 
           <div className="flex items-center gap-3">
             <Link to="/contact" className="hidden md:block">
-              <button className="bg-electric-violet text-white px-6 py-2.5 font-label-caps text-label-caps uppercase tracking-widest transition-transform hover:scale-105 active:scale-90">
+              <button className="bg-azur text-white px-6 py-2.5 font-label-caps text-label-caps uppercase tracking-widest transition-transform hover:scale-105 active:scale-90">
                 Talk to Us
               </button>
             </Link>
@@ -56,7 +56,7 @@ export default function Layout({ children }) {
             <Link to="/team" className={getNavClass("/team")} onClick={closeMobile}>Equipa</Link>
             <Link to="/contact" className={getNavClass("/contact")} onClick={closeMobile}>Contacto</Link>
             <Link to="/contact" onClick={closeMobile}>
-              <button className="w-full bg-electric-violet text-white py-3 font-label-caps text-label-caps uppercase tracking-widest mt-2">
+              <button className="w-full bg-azur text-white py-3 font-label-caps text-label-caps uppercase tracking-widest mt-2">
                 Talk to Us
               </button>
             </Link>
@@ -76,10 +76,10 @@ export default function Layout({ children }) {
               Engenharia de elite para empresas que não aceitam o comum. Líderes em transformação digital e arquitetura de sistemas.
             </p>
             <div className="flex gap-3">
-              <a className="w-10 h-10 border border-glass-border flex items-center justify-center hover:bg-electric-violet hover:border-electric-violet transition-all" href="#">
+              <a className="w-10 h-10 border border-glass-border flex items-center justify-center hover:bg-azur hover:border-azur transition-all" href="#">
                 <span className="material-symbols-outlined text-sm">alternate_email</span>
               </a>
-              <a className="w-10 h-10 border border-glass-border flex items-center justify-center hover:bg-electric-violet hover:border-electric-violet transition-all" href="#">
+              <a className="w-10 h-10 border border-glass-border flex items-center justify-center hover:bg-azur hover:border-azur transition-all" href="#">
                 <span className="material-symbols-outlined text-sm">public</span>
               </a>
             </div>

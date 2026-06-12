@@ -17,7 +17,7 @@ body {
 }
 
 .glass-card:hover {
-  border-color: rgba(138, 43, 226, 0.4);
+  border-color: rgba(0, 127, 255, 0.4);
   transform: translateY(-4px);
   box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.08), 0 4px 6px -2px rgba(0, 0, 0, 0.04);
 }
@@ -26,13 +26,13 @@ body {
   position: absolute;
   width: 400px;
   height: 400px;
-  background: radial-gradient(circle, rgba(138, 43, 226, 0.15) 0%, transparent 70%);
+  background: radial-gradient(circle, rgba(0, 127, 255, 0.15) 0%, transparent 70%);
   z-index: -1;
   pointer-events: none;
 }
 
 .hero-pattern {
-  background-image: radial-gradient(rgba(138, 43, 226, 0.1) 1px, transparent 1px);
+  background-image: radial-gradient(rgba(0, 127, 255, 0.1) 1px, transparent 1px);
   background-size: 40px 40px;
 }
 

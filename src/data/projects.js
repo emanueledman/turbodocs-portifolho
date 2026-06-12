@@ -38,7 +38,7 @@ export const projects = [
     tags: ['SENHAS DIGITAIS', 'TEMPO REAL', 'NOTIFICAÇÕES PUSH', 'MULTI-INSTITUIÇÃO'],
     stack: ['Flutter', 'Firebase', 'REST API', 'Push Notifications'],
     icon: 'confirmation_number',
-    image: imgFacilita,
+    image: 'https://img.magnific.com/vector-gratis/gente-hace-cola-detras-personajes-parados-fila_107791-14992.jpg?semt=ais_hybrid&w=740&q=80',
     featured: false,
   },
   {
@@ -50,7 +50,7 @@ export const projects = [
     tags: ['AGENTES DE IA', 'META API', 'AUTOMAÇÃO', 'INSTAGRAM & WHATSAPP'],
     stack: ['Python / LLM', 'Meta Graph API', 'Webhooks', 'React Dashboard'],
     icon: 'smart_toy',
-    image: imgTurboChat,
+    image: 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSB00p3OEqUJ3W6337QYmgRmqRR0wtNgrkbtw&s',
     featured: false,
   },
   {
@@ -62,7 +62,7 @@ export const projects = [
     tags: ['CANDIDATURAS ONLINE', 'ADMISSÕES', 'GESTÃO ACADÉMICA', 'PORTAL INSTITUCIONAL'],
     stack: ['React', 'Node.js', 'PostgreSQL', 'Segurança'],
     icon: 'school',
-    image: imgUniLuanda,
+    image: 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTx-rxbnqqAYKVjkW-rDUyyG0sXpC8Z_3683w&s',
     featured: false,
   },
 ];
